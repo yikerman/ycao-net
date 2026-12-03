@@ -7,6 +7,7 @@
          "content/pages.rkt"
          "content/bib.rkt"
          "lib/gen/static.rkt"
+         "lib/gen/cv.rkt"
          "lib/gen/posts.rkt"
          "lib/gen/pages.rkt"
          "lib/gen/index.rkt"
@@ -29,6 +30,7 @@
 
   (define generators
     (list generate-static
+          generate-cv
           generate-post-pages
           generate-standalone-pages
           generate-index

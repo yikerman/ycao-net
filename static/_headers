@@ -22,6 +22,10 @@
   ! Cache-Control
   Cache-Control: public, no-cache, proxy-revalidate
 
+/cv.pdf
+  ! Cache-Control
+  Cache-Control: public, no-cache, proxy-revalidate
+
 # posts are less frequently changed
 
 /posts/*.html

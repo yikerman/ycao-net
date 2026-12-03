@@ -26,7 +26,8 @@
          (ul
            (li "Mail: " (a ([href "mailto:yi@ycao.net"]) "yi@ycao.net")
                " (PGP key: " (a ([href "/pgp.html"]) (code "559FA8122D3FD108")) ")")
-           (li "GitHub: " (a ([href "https://github.com/yikerman"]) "@yikerman")))
+           (li "GitHub: " (a ([href "https://github.com/yikerman"]) "@yikerman"))
+           (li "CV: " (a ([href "/cv.pdf"]) "cv.pdf")))
          (h2 "AI Generated Content")
          (p "Unless otherwise noted, all content on this site is written by me. Also F You to whichever for-profit company scraping this site for training data.")
          (h2 "License")
